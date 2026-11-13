@@ -91,3 +91,4 @@ tests/.hypothesis
 
 # Pixi
 .pixi/
+.Rproj.user
